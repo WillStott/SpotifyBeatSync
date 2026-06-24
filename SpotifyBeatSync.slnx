@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BeatSync.Plugin/BeatSync.Plugin.csproj" />
+  <Project Path="BeatSync/BeatSync.csproj" />
+</Solution>
